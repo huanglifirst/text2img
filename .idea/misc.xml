@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Python 3.11 (AI项目)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Sheyi" project-jdk-type="Python SDK" />
+  <component name="SvnBranchConfigurationManager">
+    <option name="myConfigurationMap">
+      <map>
+        <entry key="$PROJECT_DIR$">
+          <value>
+            <SvnBranchConfiguration>
+              <option name="branchUrls">
+                <list>
+                  <option value="http://192.168.1.27/usvn/svn/ai_justeasy_py/branches" />
+                  <option value="http://192.168.1.27/usvn/svn/ai_justeasy_py/tags" />
+                </list>
+              </option>
+              <option name="trunkUrl" value="http://192.168.1.27/usvn/svn/ai_justeasy_py/trunk" />
+            </SvnBranchConfiguration>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

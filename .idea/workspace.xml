@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="da48cc90-14d8-4f1e-b708-c9ae2cd61291" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="2usnwD7d8fWWC1b60jqwY7UXYzF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.AI项目.executor&quot;: &quot;Run&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.comfyui_client.executor&quot;: &quot;Run&quot;,
+    &quot;Python.core.executor&quot;: &quot;Run&quot;,
+    &quot;Python.img2img.executor&quot;: &quot;Run&quot;,
+    &quot;Python.img2img_edit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mysql_test (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.mysql_test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.request_img2img_edit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.request_test2image_2pro.executor&quot;: &quot;Run&quot;,
+    &quot;Python.request_text2image_2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.request_text2image_2_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.request_text2image_comfyui.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test_high_aes_general_v21_L.executor&quot;: &quot;Run&quot;,
+    &quot;Python.text2image_2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.text2image_2_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.text2image_2pro.executor&quot;: &quot;Run&quot;,
+    &quot;Python.text2image_comfyui.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Sheyi/AI项目/routes&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Sheyi\AI项目\routes" />
+      <recent name="D:\Sheyi\AI项目\test" />
+      <recent name="D:\Sheyi\AI项目\config" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Sheyi\AI项目\test" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <myKeys>
+      <visibility group="Grunt" flag="true" />
+      <visibility group="Gulp" flag="true" />
+      <visibility group="HTTP 请求" flag="true" />
+      <visibility group="Node.js" flag="true" />
+      <visibility group="npm" flag="true" />
+      <visibility group="yarn" flag="true" />
+      <visibility group="最近的项目" flag="true" />
+      <visibility group="运行 Python 文件" flag="true" />
+      <visibility group="运行 conda 命令" flag="true" />
+      <visibility group="运行 pip 命令" flag="true" />
+      <visibility group="运行配置" flag="true" />
+    </myKeys>
+  </component>
+  <component name="RunManager" selected="Python.main">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="AI项目" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="mysql_test" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="AI项目" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test/mysql_test.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="mysql_test" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="AI项目" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test/mysql_test.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="request_text2image_comfyui" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="AI项目" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/test" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/test/request_text2image_comfyui.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="text2image_comfyui" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="AI项目" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/routes" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/routes/text2image_comfyui.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.main" />
+      <item itemvalue="Python.mysql_test" />
+      <item itemvalue="Python.request_text2image_comfyui" />
+      <item itemvalue="Python.text2image_comfyui" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+        <item itemvalue="Python.mysql_test" />
+        <item itemvalue="Python.request_text2image_comfyui" />
+        <item itemvalue="Python.text2image_comfyui" />
+        <item itemvalue="Python.mysql_test" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-PY-241.19416.19" />
+        <option value="bundled-python-sdk-337b0a7a993a-2767605e8bc2-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-241.19416.19" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration" cleanupOnStartRun="true">
+    <configuration>C:\Users\DELL\AppData\Roaming\Subversion</configuration>
+    <supportedVersion>125</supportedVersion>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="da48cc90-14d8-4f1e-b708-c9ae2cd61291" name="更改" comment="" />
+      <created>1743046386124</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743046386124</updated>
+      <workItem from="1743046387248" duration="922000" />
+      <workItem from="1743047342808" duration="1320000" />
+      <workItem from="1743058511734" duration="10309000" />
+      <workItem from="1743151779356" duration="2725000" />
+      <workItem from="1743160668498" duration="5461000" />
+      <workItem from="1743232236031" duration="5401000" />
+      <workItem from="1743243258563" duration="153000" />
+      <workItem from="1743245459604" duration="6946000" />
+      <workItem from="1743402400139" duration="10372000" />
+      <workItem from="1743419830479" duration="2187000" />
+      <workItem from="1743422413511" duration="51000" />
+      <workItem from="1743474477598" duration="2801000" />
+      <workItem from="1743558026956" duration="11302000" />
+      <workItem from="1743576878917" duration="3656000" />
+      <workItem from="1743581066809" duration="1002000" />
+      <workItem from="1743584258332" duration="3396000" />
+      <workItem from="1743648845609" duration="4025000" />
+      <workItem from="1743657114120" duration="6578000" />
+      <workItem from="1743992245096" duration="1907000" />
+      <workItem from="1743994240782" duration="31000" />
+      <workItem from="1743994317148" duration="2489000" />
+      <workItem from="1744002924381" duration="14502000" />
+      <workItem from="1744078723811" duration="8463000" />
+      <workItem from="1744090860324" duration="11878000" />
+      <workItem from="1744177953233" duration="20712000" />
+      <workItem from="1744205265306" duration="587000" />
+      <workItem from="1744254084627" duration="2877000" />
+      <workItem from="1744264146816" duration="2460000" />
+      <workItem from="1744267038951" duration="5711000" />
+      <workItem from="1744278913932" duration="4061000" />
+      <workItem from="1744338038944" duration="16561000" />
+      <workItem from="1744596901510" duration="5625000" />
+      <workItem from="1744607589740" duration="2388000" />
+      <workItem from="1744622122858" duration="749000" />
+      <workItem from="1744701507652" duration="8561000" />
+      <workItem from="1744783392203" duration="21348000" />
+      <workItem from="1745156259841" duration="1858000" />
+      <workItem from="1745203485442" duration="2799000" />
+      <workItem from="1745302568639" duration="606000" />
+      <workItem from="1745305389036" duration="14957000" />
+      <workItem from="1745381608417" duration="15098000" />
+      <workItem from="1745459865892" duration="21024000" />
+      <workItem from="1745548745126" duration="2973000" />
+      <workItem from="1745558163217" duration="15749000" />
+      <workItem from="1745575579818" duration="5390000" />
+      <workItem from="1745581713298" duration="1542000" />
+      <workItem from="1745832861749" duration="7740000" />
+      <workItem from="1745903161610" duration="15701000" />
+      <workItem from="1745929801897" duration="17000" />
+      <workItem from="1746006637611" duration="407000" />
+      <workItem from="1746009472367" duration="3706000" />
+      <workItem from="1746083692820" duration="3000" />
+      <workItem from="1746502300006" duration="22309000" />
+      <workItem from="1746585463935" duration="2605000" />
+      <workItem from="1746596182014" duration="2930000" />
+      <workItem from="1746601658330" duration="2319000" />
+      <workItem from="1746607814934" duration="9151000" />
+      <workItem from="1746620466535" duration="285000" />
+      <workItem from="1746681265823" duration="3997000" />
+      <workItem from="1746703144983" duration="5586000" />
+      <workItem from="1747121833985" duration="2867000" />
+      <workItem from="1747137452547" duration="1270000" />
+      <workItem from="1747311198361" duration="2745000" />
+      <workItem from="1747719303275" duration="6528000" />
+      <workItem from="1747801407111" duration="6464000" />
+      <workItem from="1747808977386" duration="11777000" />
+      <workItem from="1747827941643" duration="564000" />
+      <workItem from="1747905116920" duration="12405000" />
+      <workItem from="1747970533923" duration="11950000" />
+      <workItem from="1748243374429" duration="6676000" />
+      <workItem from="1748324092027" duration="13740000" />
+      <workItem from="1748421723542" duration="9895000" />
+      <workItem from="1748484794712" duration="18956000" />
+      <workItem from="1748520642693" duration="1519000" />
+      <workItem from="1748585025653" duration="5971000" />
+      <workItem from="1748599799102" duration="2973000" />
+      <workItem from="1748691472452" duration="1528000" />
+      <workItem from="1748938514702" duration="14137000" />
+      <workItem from="1749003694495" duration="1252000" />
+      <workItem from="1749020554494" duration="6194000" />
+      <workItem from="1749090536279" duration="6777000" />
+      <workItem from="1749437708029" duration="7379000" />
+      <workItem from="1749525637948" duration="4796000" />
+      <workItem from="1749555025155" duration="2693000" />
+      <workItem from="1749630908966" duration="9155000" />
+      <workItem from="1749696703108" duration="13725000" />
+      <workItem from="1749783831312" duration="15517000" />
+      <workItem from="1749957539779" duration="22681000" />
+      <workItem from="1750045005672" duration="798000" />
+      <workItem from="1750052703341" duration="10728000" />
+      <workItem from="1750160237728" duration="484000" />
+      <workItem from="1750165349493" duration="3078000" />
+      <workItem from="1750213742744" duration="3298000" />
+      <workItem from="1750223447630" duration="14524000" />
+      <workItem from="1750312121290" duration="11455000" />
+      <workItem from="1750952175529" duration="72000" />
+      <workItem from="1751436160758" duration="4741000" />
+      <workItem from="1751442320677" duration="3533000" />
+      <workItem from="1762083237931" duration="820000" />
+    </task>
+    <task id="LOCAL-00001" summary="更新了_BASE_">
+      <option name="closed" value="true" />
+      <created>1743422457094</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1743422457094</updated>
+    </task>
+    <task id="LOCAL-00002" summary="更新了test2image_2.py">
+      <option name="closed" value="true" />
+      <created>1743659759929</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1743659759929</updated>
+    </task>
+    <task id="LOCAL-00003" summary="添加了logger">
+      <option name="closed" value="true" />
+      <created>1744098616196</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1744098616196</updated>
+    </task>
+    <task id="LOCAL-00004" summary="更新了test2image_2.py">
+      <option name="closed" value="true" />
+      <created>1744194176399</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1744194176399</updated>
+    </task>
+    <task id="LOCAL-00005" summary="更新了_BASE_">
+      <option name="closed" value="true" />
+      <created>1744264598933</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1744264598933</updated>
+    </task>
+    <task id="LOCAL-00006" summary="更新">
+      <option name="closed" value="true" />
+      <created>1744810257762</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1744810257762</updated>
+    </task>
+    <task id="LOCAL-00007" summary="更新database.py">
+      <option name="closed" value="true" />
+      <created>1748588831175</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1748588831175</updated>
+    </task>
+    <task id="LOCAL-00008" summary="更新database.py">
+      <option name="closed" value="true" />
+      <created>1750338324998</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1750338324998</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="添加了logger" />
+    <MESSAGE value="更新了test2image_2.py" />
+    <MESSAGE value="更新了_BASE_" />
+    <MESSAGE value="更新" />
+    <MESSAGE value="更新database.py" />
+    <option name="LAST_COMMIT_MESSAGE" value="更新database.py" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/AI$text2image_comfyui.coverage" NAME="text2image_comfyui 覆盖结果" MODIFIED="1746608045203" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/routes" />
+    <SUITE FILE_PATH="coverage/AI$request_img2img_edit.coverage" NAME="request_img2img_edit 覆盖结果" MODIFIED="1745461388544" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test" />
+    <SUITE FILE_PATH="coverage/AI$main.coverage" NAME="main 覆盖结果" MODIFIED="1750334919065" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AI$mysql_test.coverage" NAME="mysql_test 覆盖结果" MODIFIED="1749712332230" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AI$mysql_test__1_.coverage" NAME="mysql_test (1) 覆盖结果" MODIFIED="1746586750055" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test" />
+    <SUITE FILE_PATH="coverage/AI$core.coverage" NAME="core 覆盖结果" MODIFIED="1743166816296" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/core" />
+    <SUITE FILE_PATH="coverage/AI$text2image_2_1.coverage" NAME="text2image_2_1 覆盖结果" MODIFIED="1744002987415" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/routes" />
+    <SUITE FILE_PATH="coverage/AI$img2img.coverage" NAME="img2img 覆盖结果" MODIFIED="1744268688283" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/routes" />
+    <SUITE FILE_PATH="coverage/AI$request_text2image_comfyui.coverage" NAME="request_text2image_comfyui 覆盖结果" MODIFIED="1747912551271" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test" />
+    <SUITE FILE_PATH="coverage/AI$text2image_2.coverage" NAME="text2image_2 覆盖结果" MODIFIED="1744082627925" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/routes" />
+    <SUITE FILE_PATH="coverage/AI$comfyui_client.coverage" NAME="comfyui_client 覆盖结果" MODIFIED="1745564584657" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/core" />
+    <SUITE FILE_PATH="coverage/AI$test_high_aes_general_v21_L.coverage" NAME="test_high_aes_general_v21_L 覆盖结果" MODIFIED="1744358981288" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test" />
+    <SUITE FILE_PATH="coverage/AI$request_text2image_2_1.coverage" NAME="request_text2image_2_1 覆盖结果" MODIFIED="1745461411138" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test" />
+    <SUITE FILE_PATH="coverage/AI$app.coverage" NAME="app 覆盖结果" MODIFIED="1743251973432" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/AI$img2img_edit.coverage" NAME="img2img_edit 覆盖结果" MODIFIED="1745386154930" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/routes" />
+    <SUITE FILE_PATH="coverage/AI$request_text2image_2.coverage" NAME="request_text2image_2 覆盖结果" MODIFIED="1744801918167" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test" />
+    <SUITE FILE_PATH="coverage/AI$text2image_2pro.coverage" NAME="text2image_2pro 覆盖结果" MODIFIED="1743580585896" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/routes" />
+    <SUITE FILE_PATH="coverage/AI$request_test2image_2pro.coverage" NAME="request_test2image_2pro 覆盖结果" MODIFIED="1743577107832" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test" />
+  </component>
+</project>

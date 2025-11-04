@@ -1,0 +1,23 @@
+text2image_2pro:
+  # 用户不可见参数
+  req_key: 'high_aes_general_v20L'
+  model_version: general_v2.0_L
+  return_url: false
+  logo_info:
+      add_logo: true
+      position: 3
+      language: 0
+      opacity: 0.3
+      logo_text_content: '设易科技'
+
+  # 用户可见参数
+  prompt: null
+  req_schedule_conf: general_v20_9B_pe
+  llm_seed: -1
+  seed: -1
+  scale: 3.7
+  ddim_steps: 30
+  width: 640
+  height: 640
+  use_pre_llm: true
+  use_sr: true

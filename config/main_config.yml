@@ -1,0 +1,56 @@
+# 字典文件
+_BASE_: ['text2image_2_1.yml','img2img.yml', 'img2img_edit.yml']
+
+# 日志文件
+logger_file: "logs/running.log"
+
+# 火山引擎AK SK
+ak: 'AKLTY2E5YzYwOTY1MjhjNDFiZTllNDM4M2E5YTVmYWJjMjI'
+sk: 'WmpFelltWTBOVE16TTJZNE5HUmpabUptT1dZeVlqTXpOV000WXpJNE56Zw=='
+
+# 请求超时,循环次数
+poll_num: 300
+# 一次循环等待时间
+poll_time: 1
+
+# 华为路径
+save_dir: 'newai/user/'
+
+fastapi:
+  api_host: 0.0.0.0
+  api_port: 8001
+  root_path: ""
+  title: "建e网ai"
+  description: "建e网ai项目api接口文档"
+  api_key: null
+
+OBS:
+  ak: "KZYEBV7GLT57S2SSKCXL"
+  sk: "Zy9SqTEJWsZxFrIn4PVUEGMpDHsIi7zVzBYHnFFQ"
+  server: "https://obs.cn-south-1.myhuaweicloud.com"
+  objectKey: "obs-ai-file"
+  url: "https://aiimg.justeasy.cn/"
+  path: 'newai/user/'
+
+MYSQL:
+  host: '192.168.1.101'
+  port: 3306
+  user: 'root'
+  password: "justeasy2024"
+  db: 'justeasy_ai'
+  charset: 'utf8mb4'
+  autocommit: True
+
+REDIS:
+  host: 'localhost'
+  port: 6379
+  db: 0
+  decode_responses: True
+
+# youdao
+YOUDAO:
+  url: 'https://data.justeasy.cn/home/translate/youdaotrans.php'
+  sign: 'shsdaawewrf21pdfaassfasdfldsfga893ooihafnxadfjals'
+
+
+comfyui_server_url: "https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443"

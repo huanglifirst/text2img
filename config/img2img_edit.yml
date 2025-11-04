@@ -1,0 +1,26 @@
+image2image_edit:
+# 用户不可见参数
+  req_key: 'byteedit_v2.0'
+  return_url: false
+  logo_info: # 用不用加水印不清楚，暂时不加
+      add_logo: false
+      position: 0
+      language: 0
+      opacity: 0.3
+      logo_text_content: '设易科技'
+
+  model_keys:
+    - 'req_key'
+    - 'prompt'
+    - 'seed'
+    - 'llm_seed'
+    - 'scale'
+    - 'return_url'
+    - 'logo_info'
+
+# 用户可见参数
+  prompt: null
+  llm_seed: -1
+  seed: -1
+  scale: 0.5
+  image_num: 1

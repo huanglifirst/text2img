@@ -1,0 +1,19 @@
+
+--此行及以下内容将会被忽略--
+
+A    app.py
+A    config
+A    config/main_config.yml
+A    core
+A    core/__init__.py
+A    core/core.py
+A    core/database.py
+A    docs
+AM   docs/example.png
+A    main.py
+A    readme.md
+A    requirements.txt
+A    routes
+A    routes/__init__.py
+A    routes/example.py
+AM   startup.sh

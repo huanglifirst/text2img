@@ -1,0 +1,42 @@
+text2image_2_1:
+# 用户不可见参数
+  req_key: 'high_aes_general_v21_L'
+  model_version: general_v2.1_L
+  return_url: false
+  logo_info: # 用不用加水印不清楚，暂时不加
+      add_logo: false
+      position: 3
+      language: 0
+      opacity: 0.3
+      logo_text_content: '设易科技'
+
+  # 火山模型输入参数
+  model_keys:
+    - 'req_key'
+    - 'prompt'
+    - 'model_version'
+    - 'req_schedule_conf'
+    - 'seed'
+    - 'llm_seed'
+    - 'scale'
+    - 'ddim_steps'
+    - 'width'
+    - 'height'
+    - 'use_pre_llm'
+    - 'use_sr'
+    - 'return_url'
+    - 'logo_info'
+    
+
+# 用户可见参数
+  prompt: null
+  req_schedule_conf: general_v20_9B_pe
+  image_num: 1
+  llm_seed: -1
+  seed: -1
+  scale: 3.5
+  ddim_steps: 25
+  width: 512
+  height: 512
+  use_pre_llm: true
+  use_sr: False

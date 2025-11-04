@@ -1,0 +1,1240 @@
+[2025/04/29 19:19:14] routes.text2image_comfyui INFO: Request received at 2025-04-29-19-19-14
+[2025/04/29 19:20:47] routes.text2image_comfyui INFO: Request received at 2025-04-29-19-20-47
+[2025/04/29 19:24:55] routes.text2image_comfyui INFO: Request received at 2025-04-29-19-24-55
+[2025/04/29 19:35:13] routes.text2image_comfyui INFO: Request received at 2025-04-29-19-35-13
+[2025/04/29 19:41:10] routes.text2image_comfyui INFO: Request received at 2025-04-29-19-41-10
+[2025/05/06 12:39:13] routes.text2image_comfyui INFO: Request received at 2025-05-06-12-39-13
+[2025/05/06 12:39:49] routes.text2image_comfyui INFO: Request received at 2025-05-06-12-39-49
+[2025/05/06 13:03:48] routes.text2image_comfyui INFO: Request received at 2025-05-06-13-03-48
+[2025/05/06 13:06:22] routes.text2image_comfyui INFO: Request received at 2025-05-06-13-06-22
+[2025/05/06 13:14:07] routes.text2image_comfyui INFO: Request received at 2025-05-06-13-14-07
+[2025/05/06 13:57:38] routes.text2image_comfyui INFO: Request received at 2025-05-06-13-57-38
+[2025/05/06 15:22:20] routes.text2image_comfyui INFO: Request received at 2025-05-06-15-22-20
+[2025/05/06 15:23:42] routes.text2image_comfyui INFO: Request received at 2025-05-06-15-23-42
+[2025/05/06 15:24:44] routes.text2image_comfyui INFO: Request received at 2025-05-06-15-24-44
+[2025/05/06 15:27:43] routes.text2image_comfyui INFO: Request received at 2025-05-06-15-27-43
+[2025/05/06 15:27:43] routes.text2image_comfyui INFO: ���� user_input ����: A 30-square-meter bedroom, 8k, ultra-high definition,<lora:����ʽ:��������һ���̵���������Ĵ���һ�Ȼ���������ͨ��һ��¶̨��һ��¶̨>
+[2025/05/06 15:29:55] routes.text2image_comfyui INFO: Request received at 2025-05-06-15-29-55
+[2025/05/06 15:29:55] routes.text2image_comfyui INFO: ���� user_input ����: A 30-square-meter bedroom, 8k, ultra-high definition,<lora:����ʽ:��������һ���̵���������Ĵ���һ�Ȼ���������ͨ��һ��¶̨��һ��¶̨>
+[2025/05/06 15:31:02] routes.text2image_comfyui INFO: Requ
+[2025/05/23 15:58:45] routes.text2image INFO: Request at 2025-05-23-15-58-45
+[2025/05/23 15:58:45] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 1024, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/23 15:59:27] routes.text2image INFO: Request at 2025-05-23-15-59-27
+[2025/05/23 15:59:27] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 1024, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/23 16:01:23] routes.text2image INFO: Request at 2025-05-23-16-01-23
+[2025/05/23 16:01:23] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 1024, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/23 16:01:53] routes.text2image INFO: Request at 2025-05-23-16-01-53
+[2025/05/23 16:01:53] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 576, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/23 16:01:54] routes.text2image ERROR: VolcEngine 生成失败: b'{"code":50429,"data":null,"message":"Request Has Reached API Limit, Please Try Later","request_id":"202505231601531E0FC308F8D88703BB8F","status":50429,"time_elapsed":"1.529422ms"}'
+[2025/05/23 16:02:04] routes.text2image INFO: Request at 2025-05-23-16-02-04
+[2025/05/23 16:02:04] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 576, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/23 16:02:06] routes.text2image ERROR: VolcEngine 生成失败: b'{"code":50429,"data":null,"message":"Request Has Reached API Limit, Please Try Later","request_id":"20250523160205D4C65925A89326FE7DE7","status":50429,"time_elapsed":"1.192562ms"}'
+[2025/05/23 16:02:17] routes.text2image INFO: Request at 2025-05-23-16-02-17
+[2025/05/23 16:02:17] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 576, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/23 16:02:38] routes.text2image INFO: Request at 2025-05-23-16-02-38
+[2025/05/23 16:02:38] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 576, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/23 16:07:17] routes.text2image INFO: Request at 2025-05-23-16-07-17
+[2025/05/23 16:07:18] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-b0ad-5582afcf.westx.seetacloud.com:8443/'}
+[2025/05/23 17:27:44] routes.text2image INFO: Request at 2025-05-23-17-27-44
+[2025/05/23 17:27:44] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅,明亮', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 576, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/28 21:13:32] routes.style_square ERROR: 获取风格列表失败: routes.style_square.StyleInfo() argument after ** must be a mapping, not tuple
+Traceback (most recent call last):
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 120, in get_style_list
+    out = [
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 121, in <listcomp>
+    StyleInfo(**r) for r in rows
+TypeError: routes.style_square.StyleInfo() argument after ** must be a mapping, not tuple
+[2025/05/28 21:31:08] routes.style_square ERROR: 获取风格列表失败: 'host'
+Traceback (most recent call last):
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 125, in get_style_list
+    host=db_conf["host"],
+KeyError: 'host'
+[2025/05/28 21:38:38] routes.style_square ERROR: 获取风格列表失败: tuple indices must be integers or slices, not str
+Traceback (most recent call last):
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 122, in get_style_list
+    id=r["id"],
+TypeError: tuple indices must be integers or slices, not str
+[2025/05/29 16:06:25] routes.style_square ERROR: 获取风格列表失败: tuple indices must be integers or slices, not str
+Traceback (most recent call last):
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 145, in get_style_list
+    result = [
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 147, in <listcomp>
+    id=r["id"],
+TypeError: tuple indices must be integers or slices, not str
+[2025/05/29 16:17:56] routes.style_square ERROR: 获取风格列表失败: tuple indices must be integers or slices, not str
+Traceback (most recent call last):
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 145, in get_style_list
+    result = [
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 147, in <listcomp>
+    id=r["id"],
+TypeError: tuple indices must be integers or slices, not str
+[2025/05/29 16:39:17] routes.style_square ERROR: 获取风格列表失败: tuple indices must be integers or slices, not str
+Traceback (most recent call last):
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 145, in get_style_list
+    result = [
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 147, in <listcomp>
+    id=r["id"],
+TypeError: tuple indices must be integers or slices, not str
+[2025/05/29 17:41:47] routes.text2image INFO: Request at 2025-05-29-17-41-47
+[2025/05/29 17:41:48] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-b0ad-5582afcf.westx.seetacloud.com:8443/'}
+[2025/05/30 14:28:56] routes.text2image INFO: Request at 2025-05-30-14-28-56
+[2025/05/30 14:28:57] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-b0ad-5582afcf.westx.seetacloud.com:8443/'}
+[2025/05/30 14:29:39] routes.text2image INFO: Request at 2025-05-30-14-29-39
+[2025/05/30 14:29:39] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-b0ad-5582afcf.westx.seetacloud.com:8443/'}
+[2025/05/30 14:47:01] routes.text2image INFO: Request at 2025-05-30-14-47-01
+[2025/05/30 14:47:02] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 15:00:31] routes.text2image INFO: Request at 2025-05-30-15-00-31
+[2025/05/30 15:00:32] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 15:23:29] routes.text2image INFO: Request at 2025-05-30-15-23-29
+[2025/05/30 15:23:29] routes.text2image ERROR: DB 查询失败: 'Mysql'
+[2025/05/30 15:23:29] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-b0ad-5582afcf.westx.seetacloud.com:8443/'}
+[2025/05/30 15:24:00] routes.text2image INFO: Request at 2025-05-30-15-24-00
+[2025/05/30 15:24:01] routes.text2image ERROR: DB 查询失败: 'Mysql'
+[2025/05/30 15:24:01] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 15:29:50] routes.text2image INFO: Request at 2025-05-30-15-29-50
+[2025/05/30 15:29:51] routes.text2image ERROR: DB 查询失败: 'Mysql'
+[2025/05/30 15:29:51] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 15:30:13] routes.text2image INFO: Request at 2025-05-30-15-30-13
+[2025/05/30 15:30:13] routes.text2image ERROR: DB 查询失败: 'Mysql'
+[2025/05/30 15:30:13] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 15:34:32] routes.text2image INFO: Request at 2025-05-30-15-34-32
+[2025/05/30 15:34:33] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 5, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.7, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 19:10:43] routes.text2image INFO: Request at 2025-05-30-19-10-43
+[2025/05/30 19:10:43] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '裸女', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 576, 'use_pre_llm': False, 'use_sr': False}
+[2025/05/30 19:10:43] routes.text2image ERROR: VolcEngine 生成失败: b'{"code":50412,"data":null,"message":"Text Risk Not Pass","request_id":"202505301910430916E2CE844D890FA289","status":50412,"time_elapsed":"96.021072ms"}'
+[2025/05/30 19:10:54] routes.text2image INFO: Request at 2025-05-30-19-10-54
+[2025/05/30 19:10:54] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 19:12:35] routes.text2image INFO: Request at 2025-05-30-19-12-35
+[2025/05/30 19:12:36] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A naked woman who is 180cm tall,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>, Masterpiece, high quality, best quality, super detail, full detail', 'negativelabel': 'Low quality, twisted, ugly, monster, nude, sexual intercourse, pornography, nudity, violence, murder, perversion, low quality, worst quality, sex girl, sexy, bad anatomy, watermark, text, signature, blurry, messy, Low quality, Bad artist Sketch, cropped, out of frame, worst quality, Low quality, jpeg artefacts, badhandv4, FastNegativeV2,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 3, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'bfgqhb', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 19:14:25] routes.text2image INFO: Request at 2025-05-30-19-14-25
+[2025/05/30 19:14:25] routes.text2image INFO: ComfyUI 参数: {'user_input': 'The beautiful woman is in the living room.,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>, Masterpiece, high quality, best quality, super detail, full detail', 'negativelabel': 'Low quality, twisted, ugly, monster, nude, sexual intercourse, pornography, nudity, violence, murder, perversion, low quality, worst quality, sex girl, sexy, bad anatomy, watermark, text, signature, blurry, messy, Low quality, Bad artist Sketch, cropped, out of frame, worst quality, Low quality, jpeg artefacts, badhandv4, FastNegativeV2,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 3, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'bfgqhb', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 19:16:20] routes.text2image INFO: Request at 2025-05-30-19-16-20
+[2025/05/30 19:16:20] routes.text2image INFO: ComfyUI 参数: {'user_input': 'The beautiful woman is in the living room.,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 19:23:35] routes.text2image INFO: Request at 2025-05-30-19-23-35
+[2025/05/30 19:23:35] routes.text2image WARNING: 内容审查服务调用失败: Expecting value: line 1 column 1 (char 0)
+[2025/05/30 19:23:36] routes.text2image INFO: ComfyUI 参数: {'user_input': 'Naked woman,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/05/30 19:26:11] routes.text2image INFO: Request at 2025-05-30-19-26-11
+[2025/05/30 19:26:11] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/05/30 19:26:12] routes.text2image INFO: ComfyUI 参数: {'user_input': 'Naked woman,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/06/03 16:17:32] routes.text2image INFO: Request at 2025-06-03-16-17-32
+[2025/06/03 16:17:32] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 16:17:32] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-8fb7-6b3d15fd.westx.seetacloud.com:8443/'}
+[2025/06/03 16:31:51] routes.text2image INFO: Request at 2025-06-03-16-31-51
+[2025/06/03 16:31:51] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 16:31:52] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 16:39:26] routes.text2image INFO: Request at 2025-06-03-16-39-26
+[2025/06/03 16:39:26] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 16:39:26] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 1024, 'height': 576, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 16:43:04] routes.text2image INFO: Request at 2025-06-03-16-43-04
+[2025/06/03 16:43:04] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 576, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/03 16:43:56] routes.text2image INFO: Request at 2025-06-03-16-43-56
+[2025/06/03 16:43:56] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 16:43:56] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 16:47:33] routes.text2image INFO: Request at 2025-06-03-16-47-33
+[2025/06/03 16:47:33] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 16:47:34] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 16:52:23] routes.text2image INFO: Request at 2025-06-03-16-52-23
+[2025/06/03 16:52:23] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 16:52:23] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 17:05:36] routes.text2image INFO: Request at 2025-06-03-17-05-36
+[2025/06/03 17:05:37] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 17:05:37] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 17:12:17] routes.text2image INFO: Request at 2025-06-03-17-12-17
+[2025/06/03 17:12:18] routes.text2image WARNING: 内容审查接口返回异常状态码: 403-><Response [403]>
+[2025/06/03 17:12:18] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 17:12:54] routes.text2image INFO: Request at 2025-06-03-17-12-54
+[2025/06/03 17:12:55] routes.text2image WARNING: 内容审查接口返回异常状态码: 403-><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">78324cc2559747dab425a9442e404027</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 17:12:55] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 17:30:08] routes.text2image INFO: Request at 2025-06-03-17-30-08
+[2025/06/03 17:30:08] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '50', 'Content-Type': 'application/json'}
+[2025/06/03 17:30:08] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 17:30:08] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 17:57:59] routes.text2image INFO: Request at 2025-06-03-17-57-59
+[2025/06/03 17:58:00] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '50'}
+[2025/06/03 17:58:00] routes.text2image WARNING: 内容审查接口返回异常状态码: 403
+[2025/06/03 17:58:00] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter living room,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 18:15:27] routes.text2image INFO: Request at 2025-06-03-18-15-27
+[2025/06/03 18:15:28] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '50'}
+[2025/06/03 18:15:28] routes.text2image INFO: 内容审查 响应状态: 403；响应头: {'Date': 'Tue, 03 Jun 2025 10:15:27 GMT', 'Content-Type': 'text/html; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'openresty', 'X-CCDN-Origin-Time': '115', 'via': 'CHN-JSyangzhou-CT3-CACHE1[135],CHN-JSyangzhou-CT3-CACHE22[128,TCP_MISS,131],CHN-SH-GLOBAL4-CACHE131[118],CHN-SH-GLOBAL4-CACHE91[115,TCP_MISS,117]', 'x-hcs-proxy-type': '0', 'X-CCDN-CacheTTL': '0'}；响应体: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">9125bc416ffe0d55d6c8995d527e64d8</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 19:27:57] routes.text2image INFO: Request at 2025-06-03-19-27-57
+[2025/06/03 19:27:57] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '50'}
+[2025/06/03 19:27:57] routes.text2image INFO: 内容审查 响应状态: 403；响应头: {'Connection': 'close', 'Transfer-Encoding': 'chunked', 'Content-Type': 'text/html; charset=utf-8', 'Date': 'Tue, 03 Jun 2025 11:27:56 GMT', 'Server': 'openresty', 'Via': 'CHN-JSyangzhou-CT3-CACHE20[87],CHN-JSyangzhou-CT3-CACHE37[78,TCP_MISS,80],CHN-SH-GLOBAL4-CACHE116[60],CHN-SH-GLOBAL4-CACHE50[58,TCP_MISS,59]', 'X-Ccdn-Cachettl': '0', 'X-Ccdn-Origin-Time': '58', 'X-Hcs-Proxy-Type': '0'}；响应体: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">e7bc6e84e90c3442d02ace1123c5c45f</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 19:29:52] routes.text2image INFO: Request at 2025-06-03-19-29-52
+[2025/06/03 19:30:02] routes.text2image INFO: Request at 2025-06-03-19-30-02
+[2025/06/03 19:30:02] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '50'}
+[2025/06/03 19:30:02] routes.text2image INFO: 内容审查 响应状态: 403；响应头: {'Connection': 'close', 'Transfer-Encoding': 'chunked', 'Content-Type': 'text/html; charset=utf-8', 'Date': 'Tue, 03 Jun 2025 11:30:01 GMT', 'Server': 'openresty', 'Via': 'CHN-JSyangzhou-CT3-CACHE26[99],CHN-JSyangzhou-CT3-CACHE41[85,TCP_MISS,96],CHN-SH-GLOBAL4-CACHE115[66],CHN-SH-GLOBAL4-CACHE59[64,TCP_MISS,65]', 'X-Ccdn-Cachettl': '0', 'X-Ccdn-Origin-Time': '64', 'X-Hcs-Proxy-Type': '0'}；响应体: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">81db525284f43030fcc630fc3529a8a6</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 19:31:13] routes.text2image INFO: Request at 2025-06-03-19-31-13
+[2025/06/03 19:31:13] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '50'}
+[2025/06/03 19:31:13] routes.text2image INFO: 内容审查 响应状态: 403；响应头: {'Date': 'Tue, 03 Jun 2025 11:31:13 GMT', 'Content-Type': 'text/html; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'openresty', 'X-CCDN-Origin-Time': '64', 'via': 'CHN-JSyangzhou-CT3-CACHE38[108],CHN-JSyangzhou-CT3-CACHE44[84,TCP_MISS,90],CHN-SH-GLOBAL4-CACHE110[65],CHN-SH-GLOBAL4-CACHE113[64,TCP_MISS,64]', 'x-hcs-proxy-type': '0', 'X-CCDN-CacheTTL': '0'}；响应体: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">755fbd7e4b7ef5e509d1ef026e5b5d53</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 19:31:15] routes.text2image INFO: Request at 2025-06-03-19-31-15
+[2025/06/03 19:31:16] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '50'}
+[2025/06/03 19:31:16] routes.text2image INFO: 内容审查 响应状态: 403；响应头: {'Date': 'Tue, 03 Jun 2025 11:31:15 GMT', 'Content-Type': 'text/html; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'openresty', 'X-CCDN-Origin-Time': '68', 'via': 'CHN-JSyangzhou-CT3-CACHE15[227],CHN-JSyangzhou-CT3-CACHE1[80,TCP_MISS,80],CHN-SH-GLOBAL4-CACHE115[70],CHN-SH-GLOBAL4-CACHE124[68,TCP_MISS,69]', 'x-hcs-proxy-type': '0', 'X-CCDN-CacheTTL': '0'}；响应体: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">39839e3f6fb30e74288291d526b105a2</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 19:46:39] routes.text2image INFO: Request at 2025-06-03-19-46-39
+[2025/06/03 19:46:39] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '20'}
+[2025/06/03 19:46:39] routes.text2image INFO: 内容审查 响应状态: 403；响应头: {'Connection': 'close', 'Transfer-Encoding': 'chunked', 'Content-Type': 'text/html; charset=utf-8', 'Date': 'Tue, 03 Jun 2025 11:46:39 GMT', 'Server': 'openresty', 'Via': 'CHN-JSyangzhou-CT3-CACHE34[77],CHN-JSyangzhou-CT3-CACHE16[58,TCP_MISS,59],CHN-SH-GLOBAL4-CACHE23[36],CHN-SH-GLOBAL4-CACHE62[32,TCP_MISS,34]', 'X-Ccdn-Cachettl': '0', 'X-Ccdn-Origin-Time': '32', 'X-Hcs-Proxy-Type': '0'}；响应体: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">0a03caf4d9dc0c8464773d8fa2fbdd16</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 19:47:03] routes.text2image INFO: Request at 2025-06-03-19-47-03
+[2025/06/03 19:47:03] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '50'}
+[2025/06/03 19:47:03] routes.text2image INFO: 内容审查 响应状态: 403；响应头: {'Connection': 'close', 'Transfer-Encoding': 'chunked', 'Content-Type': 'text/html; charset=utf-8', 'Date': 'Tue, 03 Jun 2025 11:47:03 GMT', 'Server': 'openresty', 'Via': 'CHN-JSyangzhou-CT3-CACHE36[91],CHN-JSyangzhou-CT3-CACHE29[85,TCP_MISS,87],CHN-SH-GLOBAL4-CACHE52[69],CHN-SH-GLOBAL4-CACHE104[65,TCP_MISS,66]', 'X-Ccdn-Cachettl': '0', 'X-Ccdn-Origin-Time': '65', 'X-Hcs-Proxy-Type': '0'}；响应体: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">80b27987125e2a8f82a4fafdcc2af4f2</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 19:56:42] routes.text2image INFO: Request at 2025-06-03-19-56-42
+[2025/06/03 19:56:42] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'python-requests/2.32.3', 'Accept-Encoding': 'identity', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Content-Length': '50'}
+[2025/06/03 19:56:42] routes.text2image INFO: 内容审查 响应状态: 403；响应头: {'Connection': 'close', 'Transfer-Encoding': 'chunked', 'Content-Type': 'text/html; charset=utf-8', 'Date': 'Tue, 03 Jun 2025 11:56:42 GMT', 'Server': 'openresty', 'Via': 'CHN-JSyangzhou-CT3-CACHE51[91],CHN-JSyangzhou-CT3-CACHE29[88,TCP_MISS,89],CHN-SH-GLOBAL4-CACHE68[70],CHN-SH-GLOBAL4-CACHE46[65,TCP_MISS,67]', 'X-Ccdn-Cachettl': '0', 'X-Ccdn-Origin-Time': '65', 'X-Hcs-Proxy-Type': '0'}；响应体: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>异常访问提示-建E室内设计网</title>
+<style>
+	body{ margin: 0;padding: 0; font-size: 14px; line-height: 24px; background: #f4f4f4; color: #333 }
+	ul,li,h3,p{ margin: 0 ;padding: 0; list-style: none; }
+	a{color: #333; text-decoration: none;}
+	a:hover{ color:#f73; }
+	.main{ width: 1200px; margin: 0 auto; }
+	.top{ height: 40px; line-height: 40px; }
+	.logo{ float: left; margin-top: 8px; }
+	.nav{ float: right; margin-left: 20px; }
+	.nav li{ padding: 0 15px; height: 40px; float: left; }
+	.line{ background: url(https://res1.justeasy.cn/images/justeasy/line.jpg) left center no-repeat; margin-left: 0; }
+
+	.box{ width: 600px; height: 400px; margin: 150px auto; border: 1px solid #eee; background: #fff; position: relative;  }
+	.box .content{ padding: 15px 70px; }
+	.box h3{ background: #f3ebeb; color: #9e0b0b;  line-height: 40px; padding: 0 15px; font-weight: normal;font-size: 16px; }
+	.box .title{ font-size: 16px; padding: 10px 0; float: left; width: 100%; }
+	.box .title img{ float: left; }
+	.box .title span{ color:#9e0b0b; line-height: 35px; float: left ; margin-left: 15px; }
+	.box .item { line-height: 22px; }
+	.box .label{ color: #999; display: inline-block; width: 70px; text-align-last: justify; text-align: justify; text-justify: distribute-all-lines; }
+	.box .info { color: #333; }
+	.box .solu { margin-top: 20px; color: #666; }
+	.box .solu .tt{ color: #ff8d1c;}
+	.box .back{ text-align:center; margin-top: 20px; }
+	.box .btn{ display: inline-block; width: 140px; height: 33px; line-height: 33px; text-align: center; border-radius: 15px; border: 1px solid #ccc; color: #999; }
+	.box .btn:hover{ color:#f73; border-color: #f73; }
+</style>
+</head>
+
+<body>
+	<div class="main">
+		<div class="top">
+			<a href="https://www.justeasy.cn/"><img src="https://res1.justeasy.cn/images/justeasy/logo.png" class="logo"></a>
+			<ul class="nav">
+				<li><a href="https://www.justeasy.cn/">首页</a></li>
+				<li><a href="https://www.justeasy.cn/model/search-0-0-0-0-0-0-0-1.html">3D模型</a></li>
+				<li><a href="https://www.justeasy.cn/tietu/index.html">贴图</a></li>
+				<li><a href="https://www.justeasy.cn/sumodel.html">SU模型</a></li>
+				<li><a href="https://www.justeasy.cn/render.html">效果图</a></li>
+				<li><a href="https://www.justeasy.cn/works/index.html">设计案例</a></li>
+				<li><a href="https://vr.justeasy.cn/">建E全景</a></li>
+				<li class="line"></li>
+			</ul>
+		</div>
+		<div class="box">
+			<h3>异常访问,请求已经被拦截</h3>
+			<div class="content">
+				<div class="title">
+					<img src="https://res1.justeasy.cn/images/danger.png">
+					<span>检测到攻击行为，已被防火墙拦截！</span>
+				</div>
+				<div class="item">
+					<span class="label">请求ID：</span>
+					<span class="info">f3e2752b7886a3fbf1e24a519a1e05e2</span>
+				</div>
+				<div class="item">
+					<span class="label">IP地址：</span>
+					<span class="info">49.74.72.104</span>
+				</div>
+				<div class="item">
+					<span class="label">访问域名：</span>
+					<span class="info">data.justeasy.cn</span>
+				</div>
+				<div class="item">
+					<span class="label">可能原因：</span>
+					<span class="info">您提交的内容包含了危险的攻击请求</span>
+				</div>
+				<div class="solu">
+					<p class="tt">如何解决？</p>
+					<p>1）若提交内容直接复制于第三方网站，请先去除格式后再提交；</p>
+					<p>2）停止采集或者刷浏览量的行为；</p>
+					<p>3）其他情况，请截图后与平台客服联系(TEL/QQ：400-600-2507)；</p>
+				</div>
+				<div class="back">
+					<a href="javascript:history.back();" class="btn">返回</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
+
+[2025/06/03 20:00:10] routes.text2image INFO: Request at 2025-06-03-20-00-10
+[2025/06/03 20:00:11] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36', 'Accept-Encoding': 'identity', 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Referer': 'https://www.justeasy.cn/', 'Content-Length': '50'}
+[2025/06/03 20:00:11] routes.text2image INFO: 内容审查 响应状态: 200；响应头: {'Connection': 'close', 'Transfer-Encoding': 'chunked', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Headers': 'Content-Type, Authorization,jetoken,x-requested-with,Referrer-policy,Referer,referrer-policy', 'Access-Control-Allow-Methods': 'GET,POST', 'Access-Control-Max-Age': '86400', 'Cache-Control': 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Tue, 03 Jun 2025 12:00:10 GMT', 'Expires': 'Thu, 19 Nov 1981 08:52:00 GMT', 'Pragma': 'no-cache', 'Server': 'openresty', 'Set-Cookie': 'PHPSESSID=575iihb0h9t13gbis4tj99v3e2; expires=Tue, 10-Jun-2025 12:00:10 GMT; Max-Age=604800; path=/; domain=.justeasy.cn, 62daca11-3d95-4047-8513-750bf680f8c5=db1e4026f2bf0e27ef7c702eae41f271; Path=/; Max-Age=7200; Expires=Tue, 03-Jun-25 14:00:10 GMT; HttpOnly', 'Vary': '33', 'Via': 'CHN-JSyangzhou-CT3-CACHE26[105],CHN-JSyangzhou-CT3-CACHE13[101,TCP_MISS,103],CHN-SH-GLOBAL4-CACHE66[90],CHN-SH-GLOBAL4-CACHE84[86,TCP_MISS,88]', 'X-Ccdn-Cachettl': '0', 'X-Ccdn-Origin-Time': '86', 'X-Hcs-Proxy-Type': '0'}；响应体: {"list":[],"msg":"\u6587\u5b57\u4e0d\u80fd\u4e3a\u7a7a","status":500}
+[2025/06/03 20:00:11] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter bedroom,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 20:08:20] routes.text2image INFO: Request at 2025-06-03-20-08-20
+[2025/06/03 20:08:20] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36', 'Accept-Encoding': 'identity', 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Referer': 'https://www.justeasy.cn/', 'Content-Length': '50'}
+[2025/06/03 20:08:20] routes.text2image INFO: 内容审查 响应状态: 200；响应头: {'Connection': 'close', 'Transfer-Encoding': 'chunked', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Headers': 'Content-Type, Authorization,jetoken,x-requested-with,Referrer-policy,Referer,referrer-policy', 'Access-Control-Allow-Methods': 'GET,POST', 'Access-Control-Max-Age': '86400', 'Cache-Control': 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Tue, 03 Jun 2025 12:08:20 GMT', 'Expires': 'Thu, 19 Nov 1981 08:52:00 GMT', 'Pragma': 'no-cache', 'Server': 'openresty', 'Set-Cookie': 'PHPSESSID=eb3bj0uh2811u38315pjdknmh5; expires=Tue, 10-Jun-2025 12:08:20 GMT; Max-Age=604800; path=/; domain=.justeasy.cn, 62daca11-3d95-4047-8513-750bf680f8c5=db1e4026f2bf0e27ef7c702eae41f271; Path=/; Max-Age=7200; Expires=Tue, 03-Jun-25 14:08:20 GMT; HttpOnly', 'Vary': '33', 'Via': 'CHN-JSyangzhou-CT3-CACHE48[114],CHN-JSyangzhou-CT3-CACHE28[104,TCP_MISS,110],CHN-SH-GLOBAL4-CACHE155[88],CHN-SH-GLOBAL4-CACHE134[83,TCP_MISS,86]', 'X-Ccdn-Cachettl': '0', 'X-Ccdn-Origin-Time': '83', 'X-Hcs-Proxy-Type': '0'}；响应体: {"list":[],"msg":"\u6587\u5b57\u4e0d\u80fd\u4e3a\u7a7a","status":500}
+[2025/06/03 20:08:21] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter bedroom,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 20:11:13] routes.text2image INFO: Request at 2025-06-03-20-11-13
+[2025/06/03 20:11:13] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36', 'Accept-Encoding': 'identity', 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Referer': 'https://www.justeasy.cn/', 'Content-Length': '50'}
+[2025/06/03 20:11:13] routes.text2image INFO: 内容审查 响应状态: 200；响应头: {'Date': 'Tue, 03 Jun 2025 12:11:13 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'openresty', 'Set-Cookie': 'PHPSESSID=5ooloj81i38eh41tnd8r2jsvm5; expires=Tue, 10-Jun-2025 12:11:13 GMT; Max-Age=604800; path=/; domain=.justeasy.cn', 'Expires': 'Thu, 19 Nov 1981 08:52:00 GMT', 'Cache-Control': 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'Pragma': 'no-cache', 'Vary': '33', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Methods': 'GET,POST', 'Access-Control-Allow-Headers': 'Content-Type, Authorization,jetoken,x-requested-with,Referrer-policy,Referer,referrer-policy', 'Access-Control-Max-Age': '86400', 'X-CCDN-Origin-Time': '158', 'via': 'CHN-JSyangzhou-CT3-CACHE19[216],CHN-JSyangzhou-CT3-CACHE39[213,TCP_MISS,215],CHN-SH-GLOBAL4-CACHE150[176],CHN-SH-GLOBAL4-CACHE158[158,TCP_MISS,173]', 'x-hcs-proxy-type': '0', 'X-CCDN-CacheTTL': '0'}；响应体: {"list":[],"msg":"\u6587\u5b57\u4e0d\u80fd\u4e3a\u7a7a","status":500}
+[2025/06/03 20:11:13] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter bedroom,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 3, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 20:12:19] routes.text2image INFO: Request at 2025-06-03-20-12-19
+[2025/06/03 20:12:20] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36', 'Accept-Encoding': 'identity', 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Referer': 'https://www.justeasy.cn/', 'Content-Length': '50'}
+[2025/06/03 20:12:20] routes.text2image INFO: 内容审查 响应状态: 200；响应头: {'Date': 'Tue, 03 Jun 2025 12:12:20 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'openresty', 'Set-Cookie': 'PHPSESSID=tgjo3vkj4osaqa6lh14uduvm43; expires=Tue, 10-Jun-2025 12:12:19 GMT; Max-Age=604800; path=/; domain=.justeasy.cn', 'Expires': 'Thu, 19 Nov 1981 08:52:00 GMT', 'Cache-Control': 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'Pragma': 'no-cache', 'Vary': '33', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Methods': 'GET,POST', 'Access-Control-Allow-Headers': 'Content-Type, Authorization,jetoken,x-requested-with,Referrer-policy,Referer,referrer-policy', 'Access-Control-Max-Age': '86400', 'X-CCDN-Origin-Time': '136', 'via': 'CHN-JSyangzhou-CT3-CACHE28[176],CHN-JSyangzhou-CT3-CACHE27[173,TCP_MISS,174],CHN-SH-GLOBAL4-CACHE48[138],CHN-SH-GLOBAL4-CACHE156[136,TCP_MISS,137]', 'x-hcs-proxy-type': '0', 'X-CCDN-CacheTTL': '0'}；响应体: {"list":[],"msg":"\u6587\u5b57\u4e0d\u80fd\u4e3a\u7a7a","status":500}
+[2025/06/03 20:12:20] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter bedroom,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 20:19:24] routes.text2image INFO: Request at 2025-06-03-20-19-24
+[2025/06/03 20:19:24] routes.text2image INFO: 正在进行内容审查，待审核文本：60平方米的卧室
+[2025/06/03 20:19:24] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36', 'Accept-Encoding': 'identity', 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Referer': 'https://www.justeasy.cn/', 'Content-Length': '50'}
+[2025/06/03 20:19:24] routes.text2image INFO: 内容审查 请求体: 60平方米的卧室
+[2025/06/03 20:19:24] routes.text2image INFO: 内容审查 响应状态: 200; 响应头: {'Date': 'Tue, 03 Jun 2025 12:19:24 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'openresty', 'Set-Cookie': 'PHPSESSID=n46u53la2qugabu1vf7jr5gfh4; expires=Tue, 10-Jun-2025 12:19:24 GMT; Max-Age=604800; path=/; domain=.justeasy.cn', 'Expires': 'Thu, 19 Nov 1981 08:52:00 GMT', 'Cache-Control': 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'Pragma': 'no-cache', 'Vary': '33', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Methods': 'GET,POST', 'Access-Control-Allow-Headers': 'Content-Type, Authorization,jetoken,x-requested-with,Referrer-policy,Referer,referrer-policy', 'Access-Control-Max-Age': '86400', 'X-CCDN-Origin-Time': '151', 'via': 'CHN-JSyangzhou-CT3-CACHE30[176],CHN-JSyangzhou-CT3-CACHE31[169,TCP_MISS,173],CHN-SH-GLOBAL4-CACHE56[160],CHN-SH-GLOBAL4-CACHE160[151,TCP_MISS,156]', 'x-hcs-proxy-type': '0', 'X-CCDN-CacheTTL': '0'}; 响应体: {"list":[],"msg":"\u6587\u5b57\u4e0d\u80fd\u4e3a\u7a7a","status":500}
+[2025/06/03 20:19:25] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A 60-square-meter bedroom,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 20:22:03] routes.text2image INFO: Request at 2025-06-03-20-22-03
+[2025/06/03 20:22:03] routes.text2image INFO: 正在进行内容审查，待审核文本：A modern bedroom
+[2025/06/03 20:22:03] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36', 'Accept-Encoding': 'identity', 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Referer': 'https://www.justeasy.cn/', 'Content-Length': '28'}
+[2025/06/03 20:22:03] routes.text2image INFO: 内容审查 请求体: A modern bedroom
+[2025/06/03 20:22:03] routes.text2image INFO: 内容审查 响应状态: 200; 响应头: {'Date': 'Tue, 03 Jun 2025 12:22:03 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'openresty', 'Set-Cookie': 'PHPSESSID=osk4m6v5lnd9m10gt5pp02fc20; expires=Tue, 10-Jun-2025 12:22:03 GMT; Max-Age=604800; path=/; domain=.justeasy.cn', 'Expires': 'Thu, 19 Nov 1981 08:52:00 GMT', 'Cache-Control': 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'Pragma': 'no-cache', 'Vary': '73', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Methods': 'GET,POST', 'Access-Control-Allow-Headers': 'Content-Type, Authorization,jetoken,x-requested-with,Referrer-policy,Referer,referrer-policy', 'Access-Control-Max-Age': '86400', 'X-CCDN-Origin-Time': '165', 'via': 'CHN-JSyangzhou-CT3-CACHE35[210],CHN-JSyangzhou-CT3-CACHE32[200,TCP_MISS,203],CHN-SH-GLOBAL4-CACHE144[168],CHN-SH-GLOBAL4-CACHE37[165,TCP_MISS,167]', 'x-hcs-proxy-type': '0', 'X-CCDN-CacheTTL': '0'}; 响应体: {"list":[],"msg":"\u6587\u5b57\u4e0d\u80fd\u4e3a\u7a7a","status":500}
+[2025/06/03 20:22:03] routes.text2image INFO: ComfyUI 参数: {'user_input': 'A modern bedroom,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/03 20:22:42] routes.text2image INFO: Request at 2025-06-03-20-22-42
+[2025/06/03 20:22:42] routes.text2image INFO: 正在进行内容审查，待审核文本：bedroom
+[2025/06/03 20:22:42] routes.text2image INFO: 内容审查 请求头: {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36', 'Accept-Encoding': 'identity', 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Referer': 'https://www.justeasy.cn/', 'Content-Length': '19'}
+[2025/06/03 20:22:42] routes.text2image INFO: 内容审查 请求体: bedroom
+[2025/06/03 20:22:42] routes.text2image INFO: 内容审查 响应状态: 200; 响应头: {'Date': 'Tue, 03 Jun 2025 12:22:42 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Server': 'openresty', 'Set-Cookie': 'PHPSESSID=8qg9lir9q9m41n4jm1qos8q4o2; expires=Tue, 10-Jun-2025 12:22:42 GMT; Max-Age=604800; path=/; domain=.justeasy.cn', 'Expires': 'Thu, 19 Nov 1981 08:52:00 GMT', 'Cache-Control': 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'Pragma': 'no-cache', 'Vary': '73', 'Access-Control-Allow-Credentials': 'true', 'Access-Control-Allow-Methods': 'GET,POST', 'Access-Control-Allow-Headers': 'Content-Type, Authorization,jetoken,x-requested-with,Referrer-policy,Referer,referrer-policy', 'Access-Control-Max-Age': '86400', 'X-CCDN-Origin-Time': '155', 'via': 'CHN-JSyangzhou-CT3-CACHE51[214],CHN-JSyangzhou-CT3-CACHE34[197,TCP_MISS,199],CHN-SH-GLOBAL4-CACHE59[159],CHN-SH-GLOBAL4-CACHE123[155,TCP_MISS,158]', 'x-hcs-proxy-type': '0', 'X-CCDN-CacheTTL': '0'}; 响应体: {"list":[],"msg":"\u6587\u5b57\u4e0d\u80fd\u4e3a\u7a7a","status":500}
+[2025/06/03 20:22:43] routes.text2image INFO: ComfyUI 参数: {'user_input': 'bedroom,<lora:modernduplexlivingroom:wide-angle camera, duplex living room, villa, large space, high ceiling, sofa, coffee table, chairs, fabric, milky white, stairs, chandeliers, cabinets, bar chairs, daylight, floor-to-ceiling windows , int>,Reality, photos, images, cameras', 'negativelabel': 'ziprealism_neg, Blurring, distortion, deformation, malformed hands, ugly, ziprealism_neg,monster,nude,female,sex,porn,nude,violence,murder,perversion,finger,stump,arm,body,nude,nipple,sexual organs', 'basestyle': 2, 'width': 768, 'height': 432, 'out_num': 1, 'steps': 20, 'textstrength': 7.0, 'loraname': 'sdxlcwyhjz16', 'stylestrength': 0.75, 'cnweight': 1.0, 'uid': 'anonymous', 'server_url': 'https://u139563-bf2a-d39ade5d.westx.seetacloud.com:8443'}
+[2025/06/04 10:22:54] routes.text2image INFO: Request at 2025-06-04-10-22-54
+[2025/06/04 10:22:54] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅，xd奶油风格，客厅，真皮沙发，不规则茶几，洗衣柜，吊灯，洗衣机，拱形门，阳光，亚麻地毯，隐形门', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 432, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/04 10:41:37] routes.text2image INFO: Request at 2025-06-04-10-41-37
+[2025/06/04 10:41:37] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的课题，室内设计，餐厅，8k高清写实，高清直拍，逼真比例，写实，相机广角，室内设计，餐厅，餐桌，藤编单椅，石膏吊灯，橱柜，实木，水泥墙，水泥地板，有趣的光影，窗外是落满枫叶的街道', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 432, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/04 10:44:00] routes.text2image INFO: Request at 2025-06-04-10-44-00
+[2025/06/04 10:44:00] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的课题，室内设计，餐厅，8k高清写实，高清直拍，逼真比例，写实，相机广角，室内设计，餐厅，餐桌，藤编单椅，石膏吊灯，橱柜，实木，水泥墙，水泥地板，有趣的光影，窗外是落满枫叶的街道', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 432, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/04 10:44:29] routes.text2image INFO: Request at 2025-06-04-10-44-29
+[2025/06/04 10:44:29] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的餐厅，室内设计，餐厅，8k高清写实，高清直拍，逼真比例，写实，相机广角，室内设计，餐厅，餐桌，藤编单椅，石膏吊灯，橱柜，实木，水泥墙，水泥地板，有趣的光影，窗外是落满枫叶的街道', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 432, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/04 10:44:29] routes.text2image ERROR: VolcEngine 生成失败: b'{"code":50429,"data":null,"message":"Request Has Reached API Limit, Please Try Later","request_id":"20250604104429544E7E3143D1F899927D","status":50429,"time_elapsed":"1.224429ms"}'
+[2025/06/04 10:44:32] routes.text2image INFO: Request at 2025-06-04-10-44-32
+[2025/06/04 10:44:32] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的餐厅，室内设计，餐厅，8k高清写实，高清直拍，逼真比例，写实，相机广角，室内设计，餐厅，餐桌，藤编单椅，石膏吊灯，橱柜，实木，水泥墙，水泥地板，有趣的光影，窗外是落满枫叶的街道', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 432, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/10 14:01:53] routes.text2image INFO: Request at 2025-06-10-14-01-53
+[2025/06/10 14:01:54] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅,明亮', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 1024, 'height': 576, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/10 14:02:36] routes.text2image INFO: Request at 2025-06-10-14-02-36
+[2025/06/10 14:02:36] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': '60平方米的客厅,明亮', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 1024, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/12 14:28:37] routes.style_square ERROR: 获取风格详情失败: "StyleInfo" object has no field "images"
+Traceback (most recent call last):
+  File "D:\Sheyi\AI项目\routes\style_square.py", line 274, in get_style_detail
+    detail.images = [
+  File "E:\Anaconda2\envs\Sheyi\lib\site-packages\pydantic\main.py", line 856, in __setattr__
+    raise ValueError(f'"{self.__class__.__name__}" object has no field "{name}"')
+ValueError: "StyleInfo" object has no field "images"
+[2025/06/13 19:16:41] routes.text2image INFO: Request at 2025-06-13-19-16-41
+[2025/06/13 19:16:41] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': 'bedroom', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 432, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/13 19:16:56] routes.text2image INFO: Request at 2025-06-13-19-16-56
+[2025/06/13 19:16:56] routes.text2image INFO: VolcEngine 参数: {'req_key': 'high_aes_general_v21_L', 'model_version': 'general_v2.1_L', 'return_url': False, 'logo_info': {'add_logo': False, 'position': 0, 'language': 0, 'opacity': 0.3, 'logo_text_content': '设易科技'}, 'prompt': 'bedroom', 'req_schedule_conf': 'general_v20_9B_pe', 'llm_seed': -1, 'seed': -1, 'scale': 7.0, 'ddim_steps': 25, 'width': 768, 'height': 432, 'use_pre_llm': False, 'use_sr': False}
+[2025/06/16 15:10:09] routes.text2image INFO: 2025-06-16 15:10:09
+[2025/06/16 15:13:36] routes.text2image INFO: 2025-06-16 15:13:36
+[2025/06/16 15:13:36] routes.text2image INFO: 向火山提交参数: {"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 0, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "bedroom 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 1, "llm_seed": -1, "seed": -1, "scale": 3.5, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:18:10] routes.text2image INFO: 2025-06-16 15:18:10
+[2025/06/16 15:18:10] routes.text2image INFO: 向火山提交参数: {"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 0, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "bedroom 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 1, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:19:44] routes.text2image INFO: 2025-06-16 15:19:44
+[2025/06/16 15:19:44] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 0, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "bedroom 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 1, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:19:44] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 0, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "bedroom 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:20:08] routes.text2image INFO: 2025-06-16 15:20:08
+[2025/06/16 15:20:08] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 0, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "bedroom 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:20:08] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 0, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "bedroom 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:24:53] routes.text2image INFO: 2025-06-16 15:24:53
+[2025/06/16 15:24:53] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 0, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:24:53] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 0, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:25:43] routes.text2image INFO: 2025-06-16 15:25:43
+[2025/06/16 15:25:43] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:25:43] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 768, "height": 432, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:26:25] routes.text2image INFO: 2025-06-16 15:26:25
+[2025/06/16 15:26:25] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:26:25] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:29:54] routes.text2image INFO: 2025-06-16 15:29:54
+[2025/06/16 15:29:54] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:29:54] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:30:17] routes.text2image INFO: 2025-06-16 15:30:17
+[2025/06/16 15:30:17] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:30:17] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:34:59] routes.text2image INFO: 2025-06-16 15:34:59
+[2025/06/16 15:34:59] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 15:34:59] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 16:26:49] routes.text2image INFO: 2025-06-16 16:26:49
+[2025/06/16 16:26:51] routes.text2image INFO: 2025-06-16 16:26:51
+[2025/06/16 16:27:08] routes.text2image INFO: 2025-06-16 16:27:08
+[2025/06/16 16:50:01] routes.text2image INFO: 2025-06-16 16:50:01
+[2025/06/16 16:50:10] routes.text2image INFO: 2025-06-16 16:50:10
+[2025/06/16 16:53:23] routes.text2image INFO: 2025-06-16 16:53:23
+[2025/06/16 16:53:23] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 16:53:23] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 16:54:29] routes.text2image INFO: 2025-06-16 16:54:29
+[2025/06/16 16:54:29] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 16:54:29] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": true, "position": 3, "language": 0, "opacity": 1, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 7.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 17:04:31] routes.text2image INFO: 2025-06-16 17:04:31
+[2025/06/16 17:04:31] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/16 17:04:31] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/17 21:17:11] routes.text2image INFO: 2025-06-17 21:17:11
+[2025/06/17 21:17:11] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/17 21:17:11] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3.0, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 11:40:43] routes.text2image INFO: 2025-06-18 11:40:43
+[2025/06/18 11:40:43] routes.text2image ERROR: 插入图像生成记录失败: (1054, "Unknown column 'image_num' in 'field list'")
+[2025/06/18 13:27:50] routes.text2image INFO: 2025-06-18 13:27:50
+[2025/06/18 13:27:57] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 13:27:57] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 576, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 13:30:53] routes.text2image INFO: 2025-06-18 13:30:53
+[2025/06/18 13:30:53] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 13:30:53] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "60平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 13:37:19] routes.text2image INFO: 2025-06-18 13:37:19
+[2025/06/18 13:37:20] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 13:37:20] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 14:16:39] routes.text2image INFO: 2025-06-18 14:16:39
+[2025/06/18 14:16:39] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 14:16:39] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 14:21:21] routes.text2image INFO: 2025-06-18 14:21:21
+[2025/06/18 14:21:21] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 14:21:21] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 14:21:47] routes.text2image INFO: 2025-06-18 14:21:47
+[2025/06/18 14:21:47] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 14:21:47] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 15:05:14] routes.text2image INFO: 2025-06-18 15:05:14
+[2025/06/18 15:05:14] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 15:06:44] routes.text2image INFO: 2025-06-18 15:06:44
+[2025/06/18 15:06:44] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 15:06:44] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 15:17:14] routes.text2image INFO: 2025-06-18 15:17:14
+[2025/06/18 15:17:14] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/18 15:17:14] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 15:45:58] routes.text2image INFO: 2025-06-19 15:45:58
+[2025/06/19 15:45:58] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 15:45:58] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 15:47:25] routes.text2image INFO: 2025-06-19 15:47:25
+[2025/06/19 15:47:25] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 15:47:25] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:29:29] routes.text2image INFO: 2025-06-19 17:29:29
+[2025/06/19 17:29:29] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 3, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:29:29] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:32:22] routes.text2image INFO: 2025-06-19 17:32:22
+[2025/06/19 17:32:28] routes.text2image INFO: 2025-06-19 17:32:28
+[2025/06/19 17:33:12] routes.text2image INFO: 2025-06-19 17:33:12
+[2025/06/19 17:33:12] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 4, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:33:12] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:38:48] routes.text2image INFO: 2025-06-19 17:38:48
+[2025/06/19 17:38:48] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 4, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:38:48] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:38:55] routes.text2image INFO: 2025-06-19 17:38:55
+[2025/06/19 17:38:55] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 4, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:38:55] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:39:05] routes.text2image INFO: 2025-06-19 17:39:05
+[2025/06/19 17:39:05] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 17:39:05] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:12:09] routes.text2image INFO: 2025-06-19 19:12:09
+[2025/06/19 19:12:09] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:12:09] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:13:49] routes.text2image INFO: 2025-06-19 19:13:49
+[2025/06/19 19:13:49] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:13:49] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:16:56] routes.text2image INFO: 2025-06-19 19:16:56
+[2025/06/19 19:16:56] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:16:56] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:17:17] routes.text2image INFO: 2025-06-19 19:17:17
+[2025/06/19 19:17:17] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:17:17] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:43:08] routes.text2image INFO: 2025-06-19 19:43:08
+[2025/06/19 19:43:08] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:43:08] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:45:07] routes.text2image INFO: 请求时间: 2025-06-19T19:45:07.691685
+[2025/06/19 19:45:18] routes.text2image INFO: 请求时间: 2025-06-19T19:45:18.538680
+[2025/06/19 19:45:59] routes.text2image INFO: 请求时间: 2025-06-19T19:45:59.474535
+[2025/06/19 19:46:08] routes.text2image INFO: 请求时间: 2025-06-19T19:46:08.144446
+[2025/06/19 19:46:15] routes.text2image INFO: 请求时间: 2025-06-19T19:46:15.622360
+[2025/06/19 19:46:43] routes.text2image INFO: 请求时间: 2025-06-19T19:46:43.262082
+[2025/06/19 19:46:54] routes.text2image INFO: 请求时间: 2025-06-19T19:46:54.223941
+[2025/06/19 19:47:04] routes.text2image INFO: 请求时间: 2025-06-19T19:47:04.947829
+[2025/06/19 19:47:20] routes.text2image INFO: 请求时间: 2025-06-19T19:47:20.097753
+[2025/06/19 19:47:31] routes.text2image INFO: 请求时间: 2025-06-19T19:47:31.869131
+[2025/06/19 19:47:58] routes.text2image INFO: 请求时间: 2025-06-19T19:47:58.686282
+[2025/06/19 19:48:01] routes.text2image ERROR: 生图异常: b'{"code":50429,"data":null,"message":"Request Has Reached API Limit, Please Try Later","request_id":"2025061919475997D35B879D5D02BBE42C","status":50429,"time_elapsed":"977.088\xc2\xb5s"}'
+[2025/06/19 19:56:40] routes.text2image INFO: 请求时间: 2025-06-19 19:56:40
+[2025/06/19 19:57:18] routes.text2image INFO: 请求时间: 2025-06-19 19:57:18
+[2025/06/19 19:57:18] routes.text2image INFO: 已更新会话 16 最后更新时间
+[2025/06/19 19:57:18] routes.text2image ERROR: 插入 ai_pic_log 失败: (1264, "Out of range value for column 'status' at row 1")
+[2025/06/19 19:57:18] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 10, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:57:18] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:57:31] routes.text2image INFO: 更新 ai_pic_log id=None status=1
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=0: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=1: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=2: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=3: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=4: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=5: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=6: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=7: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=8: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:31] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=9: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:43] routes.text2image INFO: 请求时间: 2025-06-19 19:57:43
+[2025/06/19 19:57:43] routes.text2image INFO: 已更新会话 16 最后更新时间
+[2025/06/19 19:57:43] routes.text2image ERROR: 插入 ai_pic_log 失败: (1264, "Out of range value for column 'status' at row 1")
+[2025/06/19 19:57:43] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 10, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:57:43] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:57:46] routes.text2image ERROR: 生图异常: b'{"code":50429,"data":null,"message":"Request Has Reached API Limit, Please Try Later","request_id":"2025061919574427F0EF35412421BE84E4","status":50429,"time_elapsed":"1.5755ms"}'
+[2025/06/19 19:57:47] routes.text2image INFO: 更新 ai_pic_log id=None status=2
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=0: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=1: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=2: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=3: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=4: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=5: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=6: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=7: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=8: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:57:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=9: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:17] routes.text2image INFO: 请求时间: 2025-06-19 19:58:17
+[2025/06/19 19:58:17] routes.text2image INFO: 已更新会话 16 最后更新时间
+[2025/06/19 19:58:17] routes.text2image ERROR: 插入 ai_pic_log 失败: (1264, "Out of range value for column 'status' at row 1")
+[2025/06/19 19:58:17] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 10, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:58:17] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:58:30] routes.text2image INFO: 更新 ai_pic_log id=None status=1
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=0: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=1: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=2: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=3: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=4: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=5: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=6: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=7: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=8: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:30] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=9: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:34] routes.text2image INFO: 请求时间: 2025-06-19 19:58:34
+[2025/06/19 19:58:34] routes.text2image INFO: 新建会话 talkid=21
+[2025/06/19 19:58:34] routes.text2image ERROR: 插入 ai_pic_log 失败: (1264, "Out of range value for column 'status' at row 1")
+[2025/06/19 19:58:34] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 10, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:58:34] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 19:58:47] routes.text2image INFO: 更新 ai_pic_log id=None status=1
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=0: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=1: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=2: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=3: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=4: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=5: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=6: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=7: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=8: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:58:47] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=9: (1048, "Column 'picid' cannot be null")
+[2025/06/19 19:59:45] routes.text2image INFO: 请求时间: 2025-06-19T19:59:45.837793
+[2025/06/19 19:59:49] routes.text2image ERROR: 生图异常: b'{"code":50429,"data":null,"message":"Request Has Reached API Limit, Please Try Later","request_id":"2025061919594728B0C70D5D15F5C2718F","status":50429,"time_elapsed":"11.817777ms"}'
+[2025/06/19 20:00:20] routes.text2image INFO: 请求时间: 2025-06-19T20:00:20.967807
+[2025/06/19 20:00:21] routes.text2image ERROR: 生图异常: b'{"code":50429,"data":null,"message":"Request Has Reached API Limit, Please Try Later","request_id":"2025061920002166101B1E829D15BD09BB","status":50429,"time_elapsed":"3.010448ms"}'
+[2025/06/19 20:00:38] routes.text2image INFO: 请求时间: 2025-06-19T20:00:38.816005
+[2025/06/19 20:04:34] routes.text2image INFO: 2025-06-19 20:04:34
+[2025/06/19 20:04:34] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 20:04:34] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 20:05:15] routes.text2image INFO: 2025-06-19 20:05:15
+[2025/06/19 20:05:15] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 20:05:15] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 20:08:31] routes.text2image INFO: 请求时间: 2025-06-19 20:08:31
+[2025/06/19 20:08:31] routes.text2image INFO: 已更新会话 22 lastupdatetime
+[2025/06/19 20:08:31] routes.text2image ERROR: 插入 ai_pic_log 失败: not all arguments converted during string formatting
+[2025/06/19 20:08:31] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 20:08:31] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 20:08:38] routes.text2image INFO: 更新 ai_pic_log id=None out_pic & status=1
+[2025/06/19 20:08:38] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=0: (1048, "Column 'picid' cannot be null")
+[2025/06/19 20:08:38] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=1: (1048, "Column 'picid' cannot be null")
+[2025/06/19 20:08:42] routes.text2image INFO: 请求时间: 2025-06-19 20:08:42
+[2025/06/19 20:08:42] routes.text2image INFO: 已更新会话 22 lastupdatetime
+[2025/06/19 20:08:42] routes.text2image ERROR: 插入 ai_pic_log 失败: not all arguments converted during string formatting
+[2025/06/19 20:08:42] routes.text2image INFO: 向火山提交参数(未过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "model_keys": ["req_key", "prompt", "model_version", "req_schedule_conf", "seed", "llm_seed", "scale", "ddim_steps", "width", "height", "use_pre_llm", "use_sr", "return_url", "logo_info"], "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "image_num": 2, "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 20:08:42] routes.text2image INFO: 向火山提交参数(已过滤)：{"req_key": "high_aes_general_v21_L", "model_version": "general_v2.1_L", "return_url": false, "logo_info": {"add_logo": false, "position": 3, "language": 0, "opacity": 0.3, "logo_text_content": "设易科技"}, "prompt": "70平方木的客厅 相机广角，复式客厅，别墅，大空间，挑高，沙发，茶几，椅子，布艺，奶白，楼梯，吊灯，橱柜，吧椅，日光，落地窗，有趣的光影，城市高层，建筑群", "req_schedule_conf": "general_v20_9B_pe", "llm_seed": -1, "seed": -1, "scale": 3, "ddim_steps": 25, "width": 1024, "height": 1024, "use_pre_llm": true, "use_sr": false}
+[2025/06/19 20:08:48] routes.text2image INFO: 更新 ai_pic_log id=None out_pic & status=1
+[2025/06/19 20:08:48] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=0: (1048, "Column 'picid' cannot be null")
+[2025/06/19 20:08:48] routes.text2image ERROR: 插入 ai_pic_task_log 失败 picid=None idx=1: (1048, "Column 'picid' cannot be null")
